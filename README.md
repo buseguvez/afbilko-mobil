@@ -1,5 +1,8 @@
-# afbilko-mobil
-AFBİLKO - Afet Bilgilendirme ve Koordinasyon Sistemi (Android App)
+# AFBİLKO Mobil — Afet Bilgilendirme ve Koordinasyon Sistemi (Android)
+
+[![Demo APK](https://img.shields.io/badge/Demo%20APK-v1.0.0-brightgreen)](https://github.com/guvezbuse/afbilko-mobil/releases/download/v1.0.0/afbilko.apk)
+[![Java](https://img.shields.io/badge/Java-Android-orange)](https://github.com/guvezbuse/afbilko-mobil)
+[![Firebase](https://img.shields.io/badge/Backend-Firebase-yellow)](https://github.com/guvezbuse/afbilko-mobil)
 
 Afbilko, afet anlarında kullanıcılar arasında hızlı bilgi paylaşımı, koordinasyon ve yardımlaşma sağlamak amacıyla geliştirilmiş Android tabanlı bir mobil uygulamadır. Özgün yönü; gönüllüler ve afetzedeler arasında birebir etkileşim imkanı sunarak yardımlaşmayı daha hızlı ve verimli kılmasıdır.
 
@@ -25,9 +28,22 @@ Afbilko, afet anlarında kullanıcılar arasında hızlı bilgi paylaşımı, ko
 - Mimari: Modüler Mobil Uygulama Mimarisi
 - Güvenlik Notu: Projenin güvenliği için hassas yapılandırma dosyaları (google-services.json) depodan hariç tutulmuştur. Uygulama, arka planda tarafımca yönetilen veritabanı ile çalışmaya devam etmektedir. Uygulama, Cloud Firestore üzerinden sağlanan gerçek zamanlı veri senkronizasyonu ile çalışmaktadır.
 
+## 🧑‍💻 Kaynaktan Derleme
+
+Depoda `src/main` altında Java kaynak kodu, kaynak dosyaları ve `AndroidManifest.xml`; kökte ise modül bağımlılıklarını içeren `app-build.gradle` ile `build.gradle` bulunur. Depo düz bir kaynak yapısıyla tutulduğu için klonlandıktan sonra Android Studio'da doğrudan derlenemez; hızlı deneme için yukarıdaki APK kullanılmalıdır.
+
+Kendi derlemesini almak isteyenler için önerilen yol:
+
+1. Android Studio'da boş bir Android (Java) projesi oluşturun (paket adı `com.example.afbilko`).
+2. `src/main/java`, `src/main/res` ve `AndroidManifest.xml` dosyalarını yeni projenin `app/src/main/` klasörüne kopyalayın.
+3. `app-build.gradle` içindeki bağımlılıkları (Firebase Authentication, Cloud Firestore, Firebase Storage, Google Maps vb.) yeni projenin `app/build.gradle` dosyasına ekleyin.
+4. Firebase Console'da kendi projenizi oluşturup `google-services.json` dosyasını `app/` klasörüne koyun; Authentication, Cloud Firestore ve Storage servislerini etkinleştirin.
+
+> `google-services.json` güvenlik nedeniyle depoda tutulmaz.
+
 📲 Uygulamayı Deneyimleyin (Demo)
 
-1- APK İndir: [📲 Afbilko APK dosyasını indirmek için buraya tıkla](https://github.com/guvezbuse/afbilko-mobil/raw/main/APK/afbilko.apk)
+1- APK İndir: [📲 Afbilko APK dosyasını indirmek için buraya tıkla](https://github.com/guvezbuse/afbilko-mobil/releases/download/v1.0.0/afbilko.apk) (veya [GitHub Releases](https://github.com/guvezbuse/afbilko-mobil/releases/tag/v1.0.0) sayfası)
 
 2- Kurulum Notu: Uygulamayı kurarken telefonunuz "Bilinmeyen kaynaklardan uygulama yükle" uyarısı verebilir. Kuruluma devam edebilmek için bu izni vermeniz gerekmektedir.
 Ayarlar > Güvenlik > Bilinmeyen Kaynaklar kısmından veya yükleme sırasında çıkan uyarı ekranından "Bu kaynağa izin ver" diyerek devam edebilirsiniz.
