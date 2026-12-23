@@ -1,8 +1,8 @@
 # AFBİLKO Mobil — Afet Bilgilendirme ve Koordinasyon Sistemi (Android)
 
-[![Demo APK](https://img.shields.io/badge/Demo%20APK-v1.0.0-brightgreen)](https://github.com/guvezbuse/afbilko-mobil/releases/download/v1.0.0/afbilko.apk)
-[![Java](https://img.shields.io/badge/Java-Android-orange)](https://github.com/guvezbuse/afbilko-mobil)
-[![Firebase](https://img.shields.io/badge/Backend-Firebase-yellow)](https://github.com/guvezbuse/afbilko-mobil)
+[![Demo APK](https://img.shields.io/badge/Demo%20APK-v1.0.0-brightgreen)](https://github.com/buseguvez/afbilko-mobil/releases/download/v1.0.0/afbilko.apk)
+[![Java](https://img.shields.io/badge/Java-Android-orange)](https://github.com/buseguvez/afbilko-mobil)
+[![Firebase](https://img.shields.io/badge/Backend-Firebase-yellow)](https://github.com/buseguvez/afbilko-mobil)
 
 Afbilko, afet anlarında kullanıcılar arasında hızlı bilgi paylaşımı, koordinasyon ve yardımlaşma sağlamak amacıyla geliştirilmiş Android tabanlı bir mobil uygulamadır. Özgün yönü; gönüllüler ve afetzedeler arasında birebir etkileşim imkanı sunarak yardımlaşmayı daha hızlı ve verimli kılmasıdır.
 
@@ -43,7 +43,7 @@ Kendi derlemesini almak isteyenler için önerilen yol:
 
 📲 Uygulamayı Deneyimleyin (Demo)
 
-1- APK İndir: [📲 Afbilko APK dosyasını indirmek için buraya tıkla](https://github.com/guvezbuse/afbilko-mobil/releases/download/v1.0.0/afbilko.apk) (veya [GitHub Releases](https://github.com/guvezbuse/afbilko-mobil/releases/tag/v1.0.0) sayfası)
+1- APK İndir: [📲 Afbilko APK dosyasını indirmek için buraya tıkla](https://github.com/buseguvez/afbilko-mobil/releases/download/v1.0.0/afbilko.apk) (veya [GitHub Releases](https://github.com/buseguvez/afbilko-mobil/releases/tag/v1.0.0) sayfası)
 
 2- Kurulum Notu: Uygulamayı kurarken telefonunuz "Bilinmeyen kaynaklardan uygulama yükle" uyarısı verebilir. Kuruluma devam edebilmek için bu izni vermeniz gerekmektedir.
 Ayarlar > Güvenlik > Bilinmeyen Kaynaklar kısmından veya yükleme sırasında çıkan uyarı ekranından "Bu kaynağa izin ver" diyerek devam edebilirsiniz.
